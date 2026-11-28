@@ -1,5 +1,5 @@
 # Glacier545
-Hey there. I like programming and simulations, particularly aerospace & flight simulations.
+Hey there. I like programming, game dev, and simulations, especially anything related to aerospace & flight simulation stuff.
 
 ## Currently Learning
 ### - Languages
