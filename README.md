@@ -13,7 +13,7 @@ Hey there. I'm into programming in general, game development, and simulations, e
 
 ### - Software
 <h3>
-  <img src="https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot Engine" />
+  <img src="https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
 </h3>
 
 ## Want to Learn in the Future
