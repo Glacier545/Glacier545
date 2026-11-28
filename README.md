@@ -10,6 +10,7 @@ Hey there. I like programming and simulations, particularly aerospace & flight s
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="GDScript" />
 </h3>
+
 ### - Software
 <h3>
   <img src="https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot Engine" />
@@ -22,6 +23,7 @@ Hey there. I like programming and simulations, particularly aerospace & flight s
   <img src="https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
 </h3>
+
 ### - Software
 <h3>
   <img src="https://img.shields.io/badge/octave-%230790C0.svg?style=for-the-badge&logo=octave&logoColor=white" alt="Octave" />
