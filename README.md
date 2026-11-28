@@ -27,4 +27,5 @@ Hey there. I'm into programming in general, game development, and simulations, e
 ### - Software
 <h3>
   <img src="https://img.shields.io/badge/octave-%230790C0.svg?style=for-the-badge&logo=octave&logoColor=white" alt="Octave" />
+  <img src="https://img.shields.io/badge/MATLAB-%230076A8.svg?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEuNSA1LjVsNC4yIDEuOCAyLjgtNS4zIDQgNC41IDUuNS0yLjUgNC41IDEzLjUtNi41LTIuNS00LjUgNC41LTQtNC41LTQtMS44eiIvPjwvc3ZnPg==&logoColor=white" alt="MATLAB" />
 </h3>
