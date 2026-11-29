@@ -16,7 +16,7 @@ Hey there. I'm into programming in general, game development, and simulations, e
   <img src="https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
 </h3>
 
-## Want to Learn in the Future
+## Next to Learn
 ### - Languages
 <h3>
   <img src="https://img.shields.io/badge/rust-%23CE422B.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
