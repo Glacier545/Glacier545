@@ -7,7 +7,7 @@ Hey there. I'm a student interested in programming, game development, and simula
 - Aerospace & Flight Simulation
 
 ## Currently Learning
-###- Languages
+### - Languages
 <h3>
   <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
@@ -16,20 +16,20 @@ Hey there. I'm a student interested in programming, game development, and simula
   <img src="https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="GDScript" />
 </h3>
 
-###- Software
+### - Software
 <h3>
   <img src="https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
 </h3>
 
 ## Next to Learn
-###- Languages
+### - Languages
 <h3>
   <img src="https://img.shields.io/badge/rust-%23CE422B.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
 </h3>
 
-###- Software
+### - Software
 <h3>
   <img src="https://img.shields.io/badge/octave-%230790C0.svg?style=for-the-badge&logo=octave&logoColor=white" alt="Octave" />
   <img src="https://img.shields.io/badge/MATLAB-%230076A8.svg?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEuNSA1LjVsNC4yIDEuOCAyLjgtNS4zIDQgNC41IDUuNS0yLjUgNC41IDEzLjUtNi41LTIuNS00LjUgNC41LTQtNC41LTQtMS44eiIvPjwvc3ZnPg==&logoColor=white" alt="MATLAB" />
