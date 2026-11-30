@@ -1,5 +1,10 @@
 # Glacier545
-Hey there. I'm into programming in general, game development, and simulations, especially anything related to aerospace & flight simulation stuff.
+Hey there. I'm a student interested in programming, game development, and simulations, particularly anything related to aerospace and flight simulation.
+
+## Areas of Interest
+- Software Development
+- Game Development
+- Aerospace & Flight Simulation
 
 ## Currently Learning
 ### - Languages
