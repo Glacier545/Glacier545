@@ -1,4 +1,4 @@
-# Glacier545
+![Banner thing lol](assets/github-header-banner.png)
 Hey there. I'm a student interested in programming, game development, and simulations, particularly anything related to aerospace and flight simulation.
 
 ## → Areas of Interest
