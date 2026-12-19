@@ -35,7 +35,7 @@ Hey there. I'm a student interested in programming, game development, and simula
 - <h3>Software</h3>
 <h3>
   <img src="https://img.shields.io/badge/GNU_Octave-%230790C0.svg?style=for-the-badge&logo=octave&logoColor=white" alt="GNU Octave" />
+  <img src="https://img.shields.io/badge/JSBSim-2B5B84?style=for-the-badge&logoColor=white" alt="JSBSim" />
   <img src="https://img.shields.io/badge/OpenModelica-3A6E8F?style=for-the-badge&logoColor=white" alt="OpenModelica" />
   <img src="https://img.shields.io/badge/Scilab-CD5C5C?style=for-the-badge&logoColor=white" alt="Scilab" />
-  <img src="https://img.shields.io/badge/Xcos-4472C4?style=for-the-badge&logoColor=white" alt="Xcos" />
 </h3>
