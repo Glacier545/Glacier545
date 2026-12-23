@@ -11,6 +11,7 @@ Hey there. I'm a student interested in programming, game development, and simula
 <h3>
   <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
+  <img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/rust-%23CE422B.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
@@ -25,7 +26,6 @@ Hey there. I'm a student interested in programming, game development, and simula
 ## → Next to Learn
 - <h3>Languages</h3>
 <h3>
-  <img src="https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
   <img src="https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
   <img src="https://img.shields.io/badge/GLSL-5686A5?style=for-the-badge&logo=opengl&logoColor=white" alt="GLSL" />
   <img src="https://img.shields.io/badge/HLSL-0078D4?style=for-the-badge&logoColor=white" alt="HLSL" />
