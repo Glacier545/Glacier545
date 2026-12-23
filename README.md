@@ -15,17 +15,16 @@ Hey there. I'm a student interested in programming, game development, and simula
   <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
   <img src="https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/rust-%23CE422B.svg?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white&v=1" alt="GDScript" />
 </h3>
 
 - <h3>Software</h3>
 <h3>
-  <img src="https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
 </h3>
 
 ## → Next to Learn
 - <h3>Languages</h3>
 <h3>
+  <img src="https://img.shields.io/badge/GDScript-%2374267B.svg?style=for-the-badge&logo=godotengine&logoColor=white&v=1" alt="GDScript" />
   <img src="https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white" alt="Lua" />
   <img src="https://img.shields.io/badge/GLSL-5686A5?style=for-the-badge&logo=opengl&logoColor=white" alt="GLSL" />
   <img src="https://img.shields.io/badge/HLSL-0078D4?style=for-the-badge&logoColor=white" alt="HLSL" />
@@ -34,6 +33,7 @@ Hey there. I'm a student interested in programming, game development, and simula
 
 - <h3>Software</h3>
 <h3>
+  <img src="https://img.shields.io/badge/godotengine-%23478CBF.svg?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
   <img src="https://img.shields.io/badge/GNU_Octave-%230790C0.svg?style=for-the-badge&logo=octave&logoColor=white" alt="GNU Octave" />
   <!-- Will add more here, especially for simulation software. Still exploring suitable options -->
 </h3>
