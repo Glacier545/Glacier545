@@ -5,6 +5,7 @@ Hey there. I'm a student interested in programming, game development, and simula
 - Software Development
 - Game Development
 - Aerospace & Flight Simulation
+- Guidance, Navigation, & Control
 
 ## → Currently Learning
 - <h3>Languages</h3>
